@@ -1,0 +1,11 @@
+{
+  "appId": "com.seher.surucusu3d",
+  "appName": "Şəhər Sürücüsü 3D",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#020617"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
